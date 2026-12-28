@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',()=>{const b=f.querySelector('button[type="submit"],button:not([type])');if(b&&!f.hasAttribute('data-no-loading')){b.dataset.original=b.innerHTML;b.innerHTML='<span class="spinner-border spinner-border-sm me-2"></span>Saving…';}}));});
